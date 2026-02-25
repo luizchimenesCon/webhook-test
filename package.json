@@ -1,0 +1,15 @@
+{
+  "name": "node-webhook-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini projeto para testar webhook URL via ngrok",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
